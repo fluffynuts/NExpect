@@ -6,7 +6,6 @@
 #   so this means anything you set in your package.json, eg with
 #   cross-env, will override what's in here unless you've specifically
 #   marked the setting in here as forced with !
-DOTNET_CORE=1
 BUILD_EXCLUDE=src/PeanutButter/**/*
 PACK_INCLUDE_CSPROJ=*
 PACK_EXCLUDE_CSPROJ=*Tests*,CoreConsumer, src/PeanutButter/**/*
