@@ -4,7 +4,6 @@
         "pretest": "zarro update-git-submodules",
         "update-pb-submodule": "cd src/PeanutButter && git pull --rebase",
         "upgrade-pb-packages": "cross-env UPGRADE_PACKAGES=/^peanutbutter\\..*/ zarro upgrade-packages",
-        "experiment": "zarro experiment-task",
         "test": "TEST_EXCLUDE=NExpect.Matchers.AspNetMvc.Tests,src/PeanutButter/**/* zarro test-dotnet",
         "test-all": "zarro test-dotnet",
         "pack": "zarro @",
@@ -14,7 +13,7 @@
         "verify-up-to-date": "zarro verify-up-to-date",
         "release": "cross-env BUILD_CONFIGURATION=Release zarro release",
         "release-beta": "cross-env PACK_INCREMENT_VERSION=1 VERSION_INCREMENT_STRATEGY=prerelease BUILD_CONFIGURATION=Release zarro release",
-        "clear-old-packages": "rimraf packages",
+        "clean-packages": "zarro @",
         "test-push": "zarro @",
         "test-zarro": "zarro @",
         "clean": "zarro @",
@@ -25,13 +24,11 @@
         "chalk": "^3.0.0",
         "cross-env": "^10.1.0",
         "debug": "^4.1.1",
-        "del": "^5.1.0",
         "npm-run-all2": "^9.1.0",
         "simple-git": "^4.0.2",
         "system-wrapper": "^1.7.0",
-        "ts-node": "^10.9.1",
-        "typescript": "^5.1.6",
-        "yafs": "^1.23.0",
-        "zarro": "^2.3.4"
+        "typescript": "^7.0.2",
+        "yafs": "^1.51.0",
+        "zarro": "^2.8.0"
     }
 }

@@ -1,8 +1,8 @@
 const 
   gulp = requireModule("gulp-with-help"),
-  del = require("del"),
+  { rm } = require("yafs"),
   packageDir = require("./config").packageDir;
 
 gulp.task("clean-packages", () => {
-  return del(packageDir);
+  return rm(packageDir);
 });
