@@ -413,7 +413,7 @@
     <ProjectReference Include="..\NExpect\NExpect.csproj"/>
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Include="Microsoft.AspNetCore.Mvc.Core" Version="2.3.13"/>
+    <PackageReference Include="Microsoft.AspNetCore.Mvc.Core" Version="2.3.15"/>
   </ItemGroup>
   <ItemGroup>
     <None Include="icon.png" Pack="true" PackagePath=""/>
